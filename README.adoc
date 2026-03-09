@@ -1,0 +1,5 @@
+= Platforma Skills
+
+== References
+- https://agents.md/[AGENTS.md]
+- https://agentskills.io/home[Agent Skills]
